@@ -1,0 +1,17 @@
+/* latin-ext d'abord : la dernière police déclarée sert de référence aux largeurs en « ch ». */
+@import '@fontsource/poppins/latin-ext-400.css';
+@import '@fontsource/poppins/latin-ext-500.css';
+@import '@fontsource/poppins/latin-ext-600.css';
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+
+@import './variables.css';
+@import './typography.css';
+@import './components.css';
+@import './header.css';
+@import './home.css';
+@import './pages.css';
+@import './contact.css';
+@import './footer.css';
+@import './animations.css';

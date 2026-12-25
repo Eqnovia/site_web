@@ -1,0 +1,29 @@
+:root {
+  /* Couleurs de la marque */
+  --brand: #004c99;
+  --sun: #f39910;
+  --sun-bright: #ffc766;
+  --sun-soft: #ffe9c2;
+  --sun-pale: #fff5e1;
+
+  /* Textes et fonds */
+  --ink: #0b2545;
+  --muted: #4a5f7f;
+  --surface: #f2f7fd;
+  --line: #dce9f8;
+  --line-strong: #a9c8ec;
+  --field-line: #6f93c4;
+  --on-sun: #1a1205;
+  --deep: #071c3c;
+  --deep-line: #27426e;
+  --on-deep-muted: #b9cbe4;
+
+  --shadow: 0 10px 30px rgba(11, 37, 69, 0.1);
+
+  /* Marges latérales */
+  --gutter: clamp(20px, 4vw, 56px);
+  --header-height: 69px;
+
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-wipe: cubic-bezier(0.3333, 0.6667, 0.6667, 1);
+}

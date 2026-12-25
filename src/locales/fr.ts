@@ -1,0 +1,622 @@
+import { frenchSpacing } from './frenchSpacing';
+
+/** Raccourci : un titre et son texte. */
+const item = (title: string, text: string) => ({ title, text });
+
+const content = {
+  meta: {
+    lang: 'fr',
+    title: 'Eqnovia · Solaire, stockage et électricité industrielle',
+    description:
+      "Eqnovia conçoit, construit, finance et exploite des centrales solaires et des installations électriques pour l'industrie, le tertiaire et les particuliers.",
+  },
+
+  nav: {
+    home: 'Eqnovia, accueil',
+    label: 'Navigation principale',
+    menu: 'Menu',
+    solutions: 'Solutions énergétiques',
+    utility: 'Utility-scale & développement',
+    electricite: 'Électricité & instrumentation',
+    exploitation: 'Exploitation & maintenance',
+    realisations: 'Références',
+    otherLang: 'EN',
+    otherLangLabel: 'English version',
+    start: 'Lancez votre projet',
+  },
+
+  common: { play: 'Lecture', pause: 'Pause' },
+
+  home: {
+    hero: {
+      title: ['Le partenaire', 'pour votre énergie.'],
+      lead: 'Eqnovia conçoit, construit, finance et exploite des centrales solaires et des installations électriques.',
+      references: 'Voir nos références',
+    },
+    figuresLabel: 'Chiffres clés',
+    figures: [
+      item('Solaire installé ou en cours', '10 MWc'),
+      item('Projet en développement', '6,5\u00a0MWc + 10\u00a0MWh'),
+      item('Installations industrielles, résidentielles et tertiaires réalisées', '30+'),
+      item('Ingénieurs et techniciens', '15+'),
+    ],
+    clients: 'Ils nous font confiance',
+    jobs: {
+      eyebrow: 'Quatre métiers, des équipes dédiées',
+      title: "L'énergie sous toutes ses formes, du signal à la moyenne tension.",
+      lead: "Des équipes dédiées réalisent l'installation électrique d'un site et réduisent durablement sa facture d'énergie.",
+      more: "Voir l'offre",
+      list: {
+        solutions: {
+          text: "EPC solaire et stockage, clé en main, pour l'industrie, le tertiaire et le résidentiel.",
+          tags: ['Centrales en toiture, au sol, ombrières', 'Stockage et hybridation', 'Bornes de recharge'],
+        },
+        utility: {
+          text: 'Des centrales raccordées en moyenne tension, développées, réalisées et exploitées par Eqnovia ou en partenariat.',
+          tags: ["Vente d'électricité verte en PPA", 'Partenaire de projets utility-scale'],
+        },
+        electricite: {
+          text: "Courant fort et courant faible pour l'industrie et le tertiaire, de la moyenne tension au signal.",
+          tags: ['Postes MT/BT, TGBT, armoires', 'Distribution BT, éclairage, secours', 'Instrumentation, signal, fibre optique'],
+        },
+        exploitation: {
+          text: 'Supervision en temps réel et maintenance des centrales solaires, sur toute leur durée de vie.',
+          tags: ['Monitoring continu', 'Nettoyage et interventions sur site', 'Maintenance préventive et curative'],
+        },
+      },
+    },
+    film: {
+      title: ['Eqnovia en', '70 secondes.'],
+      lead: "Pourquoi produire votre électricité, et ce que nos quatre métiers font pour vous. Un film d'animation avec voix off : activez le son.",
+      label: "Film d'animation avec voix off : Eqnovia et ses quatre métiers",
+      soundOn: 'Activer le son',
+      soundOff: 'Couper le son',
+      missing: 'Film original en attente',
+    },
+    who: {
+      eyebrow: 'Par où commencer',
+      title: 'Vous êtes…',
+      entry: 'Votre entrée',
+      list: [
+        { ...item('Industriel', "Votre facture d'électricité est élevée, vous étendez un site ou vous disposez de toitures et de terrains."), to: 'solutions' },
+        { ...item('Acteur du tertiaire', 'Hôtel, clinique, école, bureaux, centre commercial, administration : des charges importantes et une exigence de continuité.'), to: 'solutions' },
+        { ...item('Entreprise générale TCE', "Vous répondez à un appel d'offres ou démarrez un chantier et cherchez un partenaire fiable pour le lot électricité."), to: 'electricite' },
+        { ...item('Investisseur, développeur ou propriétaire foncier', "Vous portez un projet de centrale, cherchez un partenaire local ou disposez d'un terrain."), to: 'utility' },
+        { ...item("Propriétaire d'une centrale solaire", "Vous voulez que l'installation produise ce qui était prévu, année après année."), to: 'exploitation' },
+        { ...item('Particulier', 'Vous voulez équiper votre maison en solaire, avec ou sans batterie.'), to: 'solutions', section: 'residentiel' },
+      ] as WhoEntry[],
+    },
+    references: {
+      eyebrow: 'Références',
+      title: 'Des centrales en service ou en chantier.',
+      all: 'Toutes nos références',
+      label: 'Photos de nos projets',
+      shots: [
+        item('Tube et Profil', 'Sidérurgie · Casablanca · 650 kWc'),
+        item('Riva Industries', 'Sidérurgie · Jorf Lasfar · 2 MWc'),
+        item('Contifibre', 'Textile · Bir Jdid · 800 kWc'),
+        item('Frigo 2020', 'Fruits et légumes · Agadir · 200 kWc'),
+        item('Eco Transfo', 'Électrotechnique · Had Soualem · 90 kWc'),
+        item('Riva Industries', 'Chantier en cours'),
+        item('Centrale au sol', 'Résidentiel et tertiaire'),
+        item('Tube et Profil', 'Toiture industrielle'),
+        item('Contifibre', 'Toiture en deux phases'),
+        item('Ombrière photovoltaïque', 'Tertiaire'),
+      ],
+      note: "Sélection de projets industriels. S'y ajoutent plus de trente installations résidentielles et tertiaires de 8 à 20 kW, avec et sans système de stockage.",
+    },
+    project: {
+      eyebrow: 'Projet en développement',
+      title: 'Solaire + stockage',
+      power: ['6,5 MWc', 'de solaire couplés à'],
+      storage: ['10 MWh', 'de stockage.'],
+      lead: 'Un parc solaire au sol qui vendra son électricité aux industriels de la zone industrielle de la région, en contrat PPA.',
+      specs: [
+        item('Production attendue', '≈ 11 GWh par an'),
+        item('CO₂ évité', '≈ 7 700 tonnes par an'),
+        item('Modèle', "Vente d'électricité (PPA)"),
+      ],
+      day: 'Le jour, le solaire produit',
+      night: "Le stockage restitue l'énergie en dehors des heures d'ensoleillement",
+      caption: "Photographie : image d'illustration. Frise : schéma de principe.",
+    },
+    difference: {
+      eyebrow: 'Notre différence',
+      title: 'Un interlocuteur du premier diagnostic à la vingt-cinquième année.',
+      text: "Nos équipes étudient le site, dimensionnent l'installation, vous accompagnent dans le financement, construisent, raccordent, puis supervisent la production.",
+      points: [
+        "Intervention en direct auprès des maîtres d'ouvrage",
+        "Partenariat avec les entreprises tout corps d'état sur le lot électricité",
+        "Investissement porté par Eqnovia quand vous préférez acheter l'électricité plutôt que la centrale",
+      ],
+      photoAlt: 'Une dizaine de techniciens en casque et harnais, alignés devant un bâtiment industriel avec leur responsable en gilet Eqnovia',
+      timeline: {
+        label: "De l'étude à la vingt-cinquième année : étudier, dimensionner, financer, construire, raccorder, puis superviser et maintenir pendant toute l'exploitation.",
+        before: 'Avant la mise en service',
+        beforeSteps: ['Étudier', 'Dimensionner', 'Financer', 'Construire', 'Raccorder'],
+        after: ["Exploitation, jusqu'à la 25", 'e', ' année'],
+        afterSteps: ['Superviser', 'Maintenir'],
+        firstYear: 'An 1',
+        lastYear: 'An 25',
+      },
+    },
+  },
+
+  solutions: {
+    title: "Des centrales solaires clé en main, de l'étude à la mise en service.",
+    lead: "Nous concevons et construisons des installations solaires et de stockage pour les sites industriels, les bâtiments tertiaires et les maisons. Vous achetez l'installation ; nous pouvons aussi l'exploiter et la maintenir, avec la performance et la disponibilité dont dépendent les résultats financiers du projet.",
+    cta: 'Demander une étude',
+    heroAlt: 'Pose de modules solaires sur une toiture industrielle',
+    plateLabel: 'Repères pour un projet solaire',
+    plate: [
+      { label: "D'économies sur la facture d'électricité", value: '40 à 60', unit: '%' },
+      { label: 'De retour sur investissement', value: '3 à 5', unit: 'ans' },
+      { label: 'De taux de rentabilité interne', value: '> 15', unit: '%' },
+      { label: 'Produits par MWc installé, par an', value: '≈ 1,5', unit: 'GWh' },
+    ],
+    plateNote: "Ordres de grandeur, à confirmer par une étude propre à chaque site. Exemple : 1 MWc produit environ 1,5 GWh par an, soit près de 1,2 MDH HT d'économies annuelles.",
+    tech: {
+      eyebrow: 'Ce que nous installons',
+      title: 'Quatre technologies, dimensionnées pour votre site.',
+      list: [
+        { ...item('Solaire photovoltaïque', 'Installations en toiture, au sol ou en ombrière, selon la configuration du site et les surfaces disponibles.'), alt: 'Champ de panneaux solaires en toiture' },
+        { ...item('Stockage', "Consommer l'énergie solaire en dehors des heures d'ensoleillement, réduire les pics de puissance et les pénalités de dépassement."), alt: 'Conteneurs de stockage par batteries' },
+        { ...item('Mobilité électrique', 'Bornes de recharge rapide et ultra-rapide alimentées directement par la production renouvelable du site.'), alt: 'Véhicule électrique en charge' },
+        { ...item('Ombrières et sites isolés', 'Ombrières de parking, et solutions hybrides pour les sites isolés, qui associent solaire, stockage et groupe électrogène.'), alt: 'Ombrières solaires sur un parking' },
+      ],
+      note: "Photos stockage, recharge et ombrières : images d'illustration.",
+    },
+    steps: {
+      eyebrow: "Déroulement d'un projet",
+      title: "De l'analyse de faisabilité à la mise en service.",
+      list: [
+        item('Conception', 'Nous configurons le projet selon vos besoins, les caractéristiques du site et la ressource disponible, puis le traduisons en solution technique détaillée.'),
+        item('Financement', 'Nous vous accompagnons dans les demandes de crédit, de leasing et de subventions, et constituons les dossiers techniques et administratifs. Pour les toitures solaires, nous accompagnons aussi les projets éligibles au programme Solar Rooftop 500 (SR500), qui valorise leurs crédits carbone.'),
+        item('Construction', 'Nous construisons et installons les équipements sur votre site, dans le respect des délais, du budget et des standards de qualité.'),
+        item('Exploitation', "Nous suivons l'installation en temps réel et pouvons en assurer la maintenance dans le cadre d'un contrat dédié."),
+      ],
+    },
+    studies: {
+      eyebrow: "Avant d'investir",
+      title: 'Études et ingénierie.',
+      text: 'Un projet rentable commence par des chiffres fiables. Nos études sont réalisées sans engagement.',
+      specs: [
+        item('Diagnostic énergétique', "Analyse complète de vos consommations et de votre empreinte carbone, pour identifier les gisements d'économies et prioriser les actions."),
+        item('Feuille de route', 'Des recommandations concrètes, qui tiennent compte des évolutions tarifaires et réglementaires à venir.'),
+        item('Faisabilité technique', 'Contraintes du site, infrastructures existantes, réglementation, impacts environnementaux : nous dimensionnons au plus juste et identifions les risques.'),
+        item('Modélisation financière', 'CAPEX, OPEX, ROI, VAN, TRI, et le montage contractuel et juridique adapté au projet.'),
+      ],
+    },
+    delivery: {
+      eyebrow: "Pendant l'investissement",
+      title: 'Gestion de projet et réalisation.',
+      text: 'Un chantier préparé, encadré et sécurisé, du premier jour à la mise en service.',
+      specs: [
+        item('Préparation et encadrement', 'Études détaillées et analyse des risques avant le démarrage, puis supervision quotidienne du chantier par nos ingénieurs.'),
+        item('Hygiène, sécurité, environnement', "Effectif équipé et habilité, respect des règles HSE du site. En hauteur, interventions toujours en binôme, harnais et points d'ancrage contrôlés."),
+        item('Logistique', 'Matériel réceptionné, contrôlé et stocké avant la pose, selon le calendrier des travaux.'),
+        item('Délais, budget, qualité', 'Installation dans le respect des délais, du budget et des standards de qualité, avec des équipements de fournisseurs de premier plan.'),
+      ],
+    },
+    operation: {
+      eyebrow: "Après l'investissement",
+      title: 'Exploitation et maintenance.',
+      text: 'Une fois en service, la centrale est pilotée pour sa performance et sa disponibilité, année après année.',
+      cta: "Voir l'exploitation et la maintenance",
+      specs: [
+        item('Performance', "Analyse de la performance de la centrale et rapport mensuel de production, avec des recommandations quand elles s'imposent."),
+        item('Disponibilité', 'Suivi des alarmes, diagnostic à distance, dépannage par des techniciens habilités et intervention sur site sous 24 heures.'),
+        item('Consignes des fabricants', 'Contrôles, thermographie, mesures et nettoyage des modules selon les recommandations des fabricants.'),
+        item('Engagement dans la durée', "Un contrat d'exploitation et de maintenance, avec un périmètre et des engagements définis à l'avance."),
+      ],
+    },
+    table: {
+      eyebrow: 'Par type de site',
+      title: "Ce que l'on peut attendre.",
+      columns: ['Industrie', 'Réseaux multi-sites', 'Tertiaire'],
+      rows: [
+        { label: 'Exemples', cells: ['Textile, agroalimentaire, sidérurgie, cimenterie', 'Télécoms, stations-service', 'Hôtellerie, administrations'], strong: false },
+        { label: 'Taille du projet', cells: ['500 kWc à 10 MWc', '10 à 300 kWc par site', '10 à 300 kWc'], strong: true },
+        { label: 'Type de centrale', cells: ['Au sol ou en toiture', 'Généralement au sol', 'En toiture'], strong: false },
+        { label: 'Retour sur investissement', cells: ['3,5 à 4,5 ans', '4 à 5 ans', '3 à 4,5 ans'], strong: true },
+        { label: 'Économies sur la facture', cells: ['40 à 50 %', '40 à 50 %', "jusqu'à 60 %"], strong: true },
+      ],
+      note: 'Indicateurs moyens constatés, donnés à titre indicatif.',
+    },
+    home: {
+      eyebrow: 'Résidentiel',
+      title: 'Pour la maison aussi.',
+      text: "Nous équipons les villas et les petits bâtiments avec des installations de 8 à 20 kW, avec ou sans batterie. Plus d'une trentaine sont déjà en service, en résidentiel et en tertiaire.",
+      cta: 'Parler de votre maison',
+      specs: [
+        item('Étude', "Votre consommation et votre toiture, pour dimensionner l'installation au plus juste."),
+        item('Installation', 'Pose complète, raccordement et mise en service.'),
+        item('Stockage en option', "Une batterie pour consommer le soir l'électricité produite dans la journée."),
+      ],
+    },
+    storage: {
+      eyebrow: "Stockage d'énergie",
+      title: 'Le stockage : chaque kWh solaire, utilisé au bon moment.',
+      text: "Avec la loi 82-21, la revente du surplus est plafonnée à 20 % de la production et rémunérée bien en dessous du prix d'achat au réseau. Stocker votre énergie solaire pour la consommer le soir, en heure de pointe, devient souvent plus rentable que de l'injecter.",
+      chart: {
+        label: "Profil illustratif d'une journée type : la production solaire culmine à midi, le surplus est stocké, puis restitué en heure de pointe le soir.",
+        peak: 'Pointe',
+        charge: 'Charge',
+        discharge: 'Décharge',
+        hours: ['0 h', '6 h', '12 h', '18 h', '24 h'],
+        consumption: 'Consommation du site',
+        production: 'Production solaire',
+        surplus: 'Surplus stocké',
+        released: 'Restitué en pointe',
+        caption: "Profil illustratif d'une journée type",
+      },
+      four: [
+        item('Valoriser tout le surplus', "L'énergie produite à midi et non consommée est stockée au lieu d'être bridée ou revendue à bas prix."),
+        item('Effacer les heures de pointe', 'La batterie prend le relais du réseau quand le kWh est le plus cher.'),
+        item('Réduire pics et pénalités', 'Écrêtage des appels de puissance : moins de dépassements, une puissance souscrite optimisée.'),
+        item('Sécuriser la production', 'Secours en cas de coupure et moins de gasoil pour les groupes électrogènes.'),
+      ],
+      differenceTitle: 'Ce qui fait la différence chez Eqnovia',
+      difference: [
+        item('Dimensionné sur vos mesures réelles :', 'courbe de charge relevée sur site avec notre analyseur de réseau.'),
+        item('Simulation heure par heure sur un an,', "avec et sans batterie : nous ne recommandons le stockage que s'il est rentable."),
+        item('Batteries lithium fer phosphate (LFP) :', 'basse tension (LV) pour le tertiaire et les petites puissances, haute tension (HV) pour les sites industriels.'),
+      ],
+    },
+    gallery: {
+      eyebrow: 'Sur le terrain',
+      title: 'Nos métiers, en images.',
+      list: [
+        { caption: 'Centrale solaire en toiture industrielle.', alt: 'Toiture industrielle équipée de panneaux solaires, vue du ciel' },
+        { caption: 'Pose des modules.', alt: 'Deux techniciens posent des modules solaires' },
+        { caption: 'Onduleurs et chemins de câbles.', alt: 'Onduleurs muraux alignés dans un atelier' },
+        { caption: 'Sécurité : briefing avant le travail en hauteur.', alt: "Techniciens en harnais réunis autour de leur chef d'équipe avant de monter en toiture" },
+        { caption: 'Suivi de chantier par nos ingénieurs.', alt: 'Deux ingénieurs Eqnovia en équipement de sécurité sur une toiture' },
+        { caption: 'Courant fort : chemins de câbles et raccordement.', alt: 'Technicien fixant un chemin de câbles' },
+      ],
+    },
+  },
+
+  utility: {
+    title: 'Nous développons, réalisons et exploitons des centrales solaires raccordées en moyenne tension.',
+    lead: 'Eqnovia développe des centrales qui vendent leur électricité aux industriels, et prend part aux projets de grande taille comme partenaire et partie prenante.',
+    cta: 'Proposer un site ou un partenariat',
+    heroCaption: "Image d'illustration.",
+    heroAlt: 'Centrale solaire au sol',
+    roles: {
+      eyebrow: 'Deux rôles',
+      title: 'Développeur-investisseur, ou partenaire de votre projet.',
+      list: [
+        {
+          eyebrow: 'Développeur de centrales',
+          title: "Nous portons l'investissement",
+          text: "Eqnovia, notamment avec son partenaire financier Empower New Energy, prend en charge 100 % de l'investissement : études, matériel, construction.",
+          points: [
+            'Responsabilité totale de la performance, de la maintenance et des assurances pendant toute la durée du contrat',
+            'Sur vos propres sites, en toiture ou au sol',
+            'Ou sur un terrain tiers que nous louons et sécurisons pour vos besoins',
+          ],
+        },
+        {
+          eyebrow: 'Projets utility-scale',
+          title: 'Nous nous associons aux grands projets',
+          text: "Sur les centrales solaires de grande taille, nous intervenons aux côtés des développeurs, des investisseurs et des donneurs d'ordre.",
+          points: [
+            'Développement et études',
+            'Construction et lots électriques moyenne et basse tension',
+            'Exploitation et maintenance de la centrale',
+          ],
+        },
+      ],
+    },
+    ppa: {
+      eyebrow: "Le contrat d'achat d'électricité",
+      title: "Réduire vos coûts d'énergie sans mobiliser votre trésorerie.",
+      text: "Vous achetez l'électricité verte produite par la centrale, en PPA ou en PSA, à un tarif fixe ou indexé, compétitif et inférieur à celui de votre facture d'électricité.",
+      cta: 'Étudier un financement pour votre site',
+      note: "À la clé, un contrat de service énergétique. Le financement d'un projet selon ce modèle reste soumis à l'étude technique et financière et à l'accord de notre partenaire financier.",
+      specs: [
+        item('Économies immédiates', 'La facture baisse dès le premier jour de mise en service.'),
+        item('Trésorerie préservée', 'Vos capitaux restent disponibles pour votre cœur de métier.'),
+        item('Visibilité', "Un prix du kWh stable sur 10 à 25 ans, à l'abri de la volatilité des marchés de l'énergie."),
+        item('Transfert de propriété', "La centrale peut vous revenir en fin de contrat sans frais, ou avant, contre un montant défini à l'avance."),
+      ],
+    },
+    park: {
+      eyebrow: 'Projet en développement',
+      title: 'Un parc solaire dans la région de Fès-Meknès.',
+      text: "6,5 MWc de photovoltaïque au sol couplés à 10 MWh de stockage. L'électricité sera vendue en PPA aux industriels de la zone industrielle de la région.",
+      specs: [
+        item('Localisation', 'Région de Fès-Meknès'),
+        item('Clients', 'Industriels de la zone industrielle'),
+        item('Modèle', "PPA, vente d'électricité"),
+        item('Statut', 'En développement'),
+      ],
+      schematic: {
+        label: 'Schéma de principe du parc de la région de Fès-Meknès : un champ solaire de 6,5 MWc et un stockage de 10 MWh alimentent un poste moyenne tension, qui dessert les industriels de la zone en contrat PPA.',
+        field: 'CHAMP SOLAIRE',
+        fieldValue: '6,5 MWc',
+        storage: 'STOCKAGE',
+        storageValue: '10 MWh',
+        substation: 'POSTE',
+        voltage: 'MOYENNE TENSION',
+        zone: 'ZONE INDUSTRIELLE',
+        client: 'CLIENT PPA',
+        caption: 'Schéma de principe.',
+      },
+    },
+    ways: {
+      eyebrow: 'Travailler avec nous',
+      title: "Trois façons d'entrer dans un projet.",
+      list: [
+        { ...item("Industriel acheteur d'électricité", 'Vous voulez une électricité moins chère et plus verte, sans investir dans la centrale.'), action: 'Étudier un PPA' },
+        { ...item('Propriétaire foncier', "Vous disposez d'un terrain proche d'une zone industrielle ou d'un poste de raccordement."), action: 'Proposer un terrain' },
+        { ...item('Investisseur ou développeur', 'Vous cherchez un partenaire local pour développer, construire ou exploiter une centrale.'), action: 'Proposer un partenariat' },
+      ],
+    },
+  },
+
+  electricite: {
+    title: 'Courant fort et courant faible, de la moyenne tension au signal.',
+    lead: "Nous réalisons les installations électriques des sites industriels et des bâtiments tertiaires, en direct pour les maîtres d'ouvrage ou aux côtés des entreprises générales.",
+    cta: 'Consulter Eqnovia sur un lot',
+    heroAlt: 'Armoire électrique ouverte et onduleurs dans un atelier',
+    power: {
+      eyebrow: 'Courant fort',
+      title: 'AC moyenne et basse tension.',
+      text: "Du raccordement au réseau du distributeur jusqu'au dernier départ d'atelier.",
+      caption: 'Armoire de distribution sur site industriel.',
+      alt: 'Armoire de distribution basse tension avec disjoncteurs',
+      specs: [
+        item('Postes MT/BT', 'Postes de transformation et raccordement au réseau du distributeur.'),
+        item('TGBT et armoires', 'Tableaux généraux, tableaux divisionnaires, armoires de commande et de process.'),
+        item('Distribution BT', 'Câblage de puissance et alimentation des équipements.'),
+        item('Éclairage', 'Intérieur, extérieur et de sécurité.'),
+        item('Énergie de secours', 'Groupes électrogènes et onduleurs pour les fonctions critiques.'),
+        item("Qualité de l'énergie", "Compensation de l'énergie réactive."),
+      ],
+    },
+    signal: {
+      eyebrow: 'Courant faible',
+      title: 'Instrumentation et signal.',
+      text: "Les mêmes équipes tirent la puissance et l'information, ce qui évite un intervenant de plus sur le chantier.",
+      caption: "Raccordement en pied d'onduleur.",
+      alt: 'Raccordement de câbles sous un onduleur',
+      specs: [
+        item('Instrumentation', "Câblage d'instrumentation et de signal sur les sites de process."),
+        item('Fibre optique', "Réseaux en fibre optique pour l'industrie et le tertiaire."),
+        item('Courant faible', 'En complément du courant fort, pour une prise en charge globale du lot électricité.'),
+      ],
+    },
+    sectors: {
+      eyebrow: 'Deux terrains',
+      title: 'Industrie et tertiaire.',
+      list: [
+        {
+          title: 'Industriel',
+          text: 'Usines de process, agroalimentaire, textile, sidérurgie, logistique, data centers.',
+          points: [
+            'Électricité de process : alimentation des lignes de production et des utilités (air comprimé, froid, pompage)',
+            'Postes MT/BT, TGBT, armoires de commande et de process',
+            "Continuité et qualité de l'énergie : secours, compensation",
+            'Solaire en autoconsommation et stockage, avec la même équipe',
+          ],
+        },
+        {
+          title: 'Tertiaire',
+          text: 'Hôtellerie, bureaux, santé, enseignement, commerces, résidences.',
+          points: [
+            'Distribution électrique : TGBT, tableaux et câblage du bâtiment',
+            'Éclairage intérieur, extérieur et de sécurité',
+            'Énergie de secours pour les fonctions critiques',
+            'Solaire en toiture et bornes de recharge',
+          ],
+        },
+      ],
+    },
+    contractors: {
+      eyebrow: 'Entreprises générales',
+      title: 'Le lot électricité, tenu de bout en bout.',
+      text: "Nous prenons en charge le lot courant fort aux côtés de l'entreprise générale, dans le respect du planning, du budget et des exigences du bureau de contrôle.",
+      points: [
+        "Études d'exécution et notes de calcul",
+        'Fourniture et pose',
+        'Essais et mise en service',
+        'Variantes solaire et recharge pour enrichir votre offre',
+      ],
+      caption: 'Approvisionnement câbles sur chantier.',
+      alt: 'Tourets de câbles stockés sur un chantier',
+    },
+  },
+
+  exploitation: {
+    title: "Nous supervisons et entretenons vos centrales solaires pour qu'elles produisent ce qui était prévu.",
+    lead: "Suivi en temps réel par nos ingénieurs, détection rapide des défaillances, nettoyage des modules et intervention sur site, pendant toute la durée de vie de l'installation.",
+    cta: 'Demander une offre de maintenance',
+    heroAlt: 'Technicien Eqnovia lavant des modules solaires au jet, en toiture',
+    contract: {
+      eyebrow: 'Ce que couvre un contrat',
+      title: 'Une centrale suivie chaque jour.',
+      text: 'Une installation solaire fonctionne vingt-cinq ans et plus. Sa rentabilité dépend de la production réelle, année après année.',
+      specs: [
+        item('Supervision en temps réel', "Notre équipe d'ingénieurs suit la production de l'installation en continu."),
+        item('Détection des défaillances', 'Le monitoring continu repère rapidement tout écart ou toute panne.'),
+        item('Nettoyage des modules', "Lavage manuel ou au robot, selon les recommandations du fabricant des modules, en général quatre à six fois par an selon l'encrassement du site."),
+        item('Intervention rapide', 'Nos techniciens interviennent sur site sous 24 heures.'),
+        item('Optimisation', "Nous ajustons l'exploitation pour maintenir les performances sur la durée de vie du système."),
+        item('Contrat O&M', "Un contrat d'exploitation et de maintenance, avec un périmètre et des engagements définis à l'avance."),
+      ],
+    },
+    gallery: [
+      { caption: 'Robot de nettoyage sur une rangée de modules.', alt: "Robot de nettoyage sur une rangée de modules solaires, relié à son tuyau d'eau" },
+      { caption: 'Le robot en service, suivi par son opérateur.', alt: 'Vidéo : le robot de nettoyage avance sur une rangée de modules, son opérateur derrière lui' },
+      { caption: 'Lavage au jet, à la pression recommandée par le fabricant.', alt: 'Technicien lavant des modules solaires au jet depuis le chemin de toiture' },
+      { caption: "Contrôle d'un onduleur.", alt: 'Technicien en gilet Eqnovia contrôlant un onduleur' },
+      { caption: 'Intervention sur un chemin de câbles.', alt: 'Technicien intervenant sur un chemin de câbles en toiture solaire' },
+      { caption: 'Intervention en toiture, sous harnais.', alt: 'Technicien intervenant en bord de toiture' },
+    ],
+    reports: {
+      eyebrow: 'Ce que vous recevez',
+      title: 'Des rapports qui disent ce que produit la centrale, et pourquoi.',
+      text: "Chaque anomalie relevée est localisée, photographiée et suivie jusqu'à sa clôture.",
+      specs: [
+        item('Rapport de performance', 'Chaque mois : production et performance, pertes et leurs causes, effet des nettoyages, alarmes et événements, recommandations.'),
+        item('Rapport annuel', "Synthèse de l'année, résultats de la thermographie et des mesures, tendances, recommandations."),
+        item("Compte rendu d'intervention", 'À chaque dépannage : motif, diagnostic, actions réalisées, résultat, suites à donner.'),
+        item('Rapport de nettoyage', 'Photos avant et après, description des opérations réalisées.'),
+      ],
+    },
+    cases: {
+      eyebrow: 'Pour quelles centrales',
+      title: 'Trois situations.',
+      list: [
+        { ...item('Une centrale construite par Eqnovia', "Le suivi commence à la mise en service, par l'équipe qui a conçu l'installation."), action: 'Solutions énergétiques' },
+        { ...item('Une centrale en PPA', "L'exploitation, la maintenance et les assurances sont incluses pendant toute la durée du contrat."), action: 'Utility-scale & développement' },
+        { ...item('Une centrale déjà en service', "Nous pouvons reprendre l'exploitation d'une installation existante après un état des lieux."), action: 'Demander un état des lieux' },
+      ],
+    },
+  },
+
+  realisations: {
+    eyebrow: 'Références',
+    title: 'Nos réalisations.',
+    lead: "Des centrales solaires en toiture, au sol et en ombrière, conçues selon les spécificités de chaque site, pour l'industrie, le tertiaire et le résidentiel.",
+    photos: 'Photos du projet',
+    photo: 'Photo',
+    inProgress: 'En chantier',
+    specs: {
+      power: 'Puissance installée',
+      year: 'Mise en service',
+      output: 'Production annuelle',
+      expectedOutput: 'Production annuelle attendue',
+      co2: 'CO₂ évité par an',
+      scope: 'Périmètre Eqnovia',
+    },
+    projects: {
+      tube: { sector: 'Sidérurgie · Casablanca', text: 'Une centrale en toiture sur un site sidérurgique, construite puis exploitée par Eqnovia.', power: '650 kWc', year: '2026', output: '≈ 1,1 GWh', co2: '≈ 770 t', scope: 'EPC + O&M' },
+      riva: { sector: 'Sidérurgie · Jorf Lasfar', text: 'La plus grande toiture du portefeuille, en chantier.', power: '2 MWc', year: '2027 (en cours)', output: '≈ 3,4 GWh', co2: '≈ 2 400 t', scope: 'EPC + O&M' },
+      contifibre: { sector: 'Textile · Bir Jdid', text: "Une centrale en toiture réalisée en deux phases, sans arrêter la production de l'usine.", power: '800 kWc (en 2 phases)', year: '2026', output: '≈ 1,4 GWh', co2: '≈ 950 t', scope: 'EPC' },
+      frigo: { sector: 'Fruits et légumes · Agadir', text: "Une station de conditionnement : retour sur investissement en 5 ans et 5,2 MDH d'économies sur 25 ans.", power: '200 kWc', year: '2024', output: '≈ 340 MWh', co2: '≈ 240 t', scope: 'EPC' },
+      eco: { sector: 'Électrotechnique · Had Soualem', text: 'Une toiture terrasse équipée sur structures inclinées.', power: '90 kWc', year: '2026', output: '≈ 150 MWh', co2: '≈ 110 t', scope: 'EPC' },
+    },
+    note: 'Production annuelle et CO₂ évité : estimations sur la base de 1 700 kWh produits par kWc et par an et de 0,7 tonne de CO₂ évitée par MWh.',
+    others: {
+      eyebrow: 'Autres réalisations',
+      title: "Résidentiel et tertiaire : plus d'une trentaine d'installations de 8 à 20 kW.",
+      text: 'Avec et sans système de stockage, en toiture, au sol et sur ombrière.',
+      list: ['Centrale au sol.', 'Ombrière photovoltaïque.', 'Structure triangulaire avec socles en béton, résidentiel.', 'Structure surélevée.'],
+    },
+    next: 'Votre site peut être le prochain.',
+  },
+
+  contact: {
+    eyebrow: 'Contact',
+    title: 'Lancez votre projet.',
+    text: "Quelques informations suffisent pour que nous revenions vers vous rapidement : votre activité et votre site, votre besoin, vos factures d'électricité des douze derniers mois, les surfaces disponibles et votre calendrier.",
+    step: (n: number, total: number) => `Étape ${n} sur ${total}`,
+    back: 'Retour',
+    next: 'Continuer',
+    sendWhatsApp: 'Envoyer par WhatsApp',
+    sendEmail: 'Envoyer par e-mail',
+    select: 'À préciser',
+    unit: {
+      legend: 'Votre projet concerne',
+      solutions: item('Solutions énergétiques', 'Solaire, stockage, recharge'),
+      utility: item('Utility-scale et développement', 'PPA, terrain, partenariat'),
+      electricite: item('Électricité et instrumentation', 'Lot électricité, courants forts et faibles'),
+      exploitation: item('Exploitation et maintenance', 'Supervision, nettoyage, interventions'),
+    },
+    needs: {
+      legend: 'Votre besoin',
+      hint: 'Plusieurs choix possibles.',
+      solutions: ['Solaire photovoltaïque', 'Stockage', 'Recharge de véhicules électriques', 'Ombrière de parking', 'Site isolé', 'Étude ou diagnostic énergétique', 'Installation pour une maison'],
+      utility: ['Étudier un financement ou un PPA', 'Proposer un terrain', 'Proposer un partenariat'],
+      electricite: ['Postes MT/BT', 'TGBT et armoires', 'Distribution BT', 'Éclairage', 'Énergie de secours', "Qualité de l'énergie", 'Instrumentation', 'Fibre optique', 'Courant faible'],
+      exploitation: ['Supervision', 'Nettoyage des modules', 'Maintenance et interventions', 'Contrat O&M', "Reprise d'une centrale déjà en service"],
+    },
+    site: {
+      legend: 'Votre site',
+      hint: 'Ces informations sont facultatives.',
+      city: 'Ville ou région',
+      otherCity: 'Autre ville ou région',
+      otherCityField: 'Précisez la ville ou la région',
+      timeline: 'Calendrier',
+      timelineOptions: ['Dès que possible', 'Dans les six mois', "Dans l'année", "Au-delà d'un an"],
+      size: {
+        solutions: { label: 'Surface disponible (toiture, parking ou terrain)', options: ['Moins de 100 m²', '100 à 500 m²', '500 à 2 000 m²', '2 000 à 10 000 m²', 'Plus de 10 000 m²'] },
+        utility: { label: 'Surface du terrain', options: ['Moins de 2 ha', '2 à 10 ha', '10 à 50 ha', 'Plus de 50 ha', "Pas de terrain, achat d'électricité"] },
+        electricite: { label: 'Nature du chantier ou du lot', options: ['Bâtiment industriel neuf', "Extension ou rénovation d'un site industriel", 'Bâtiment tertiaire', 'Poste ou raccordement', 'Autre'] },
+        exploitation: { label: 'Puissance de la centrale', options: ['Moins de 100 kWc', '100 à 500 kWc', '500 kWc à 1 MWc', '1 à 5 MWc', 'Plus de 5 MWc'] },
+      },
+      bill: "Facture d'électricité mensuelle, même approximative",
+      billOptions: ['Moins de 5 000 DH', '5 000 à 20 000 DH', '20 000 à 50 000 DH', '50 000 à 200 000 DH', '200 000 à 500 000 DH', 'Plus de 500 000 DH'],
+      details: 'Détails techniques (facultatif)',
+      technical: {
+        solutions: [
+          { label: 'Puissance souscrite (kVA)' },
+          { label: 'Raccordement', options: ['Basse tension', 'Moyenne tension'] },
+          { label: 'Consommation annuelle (kWh)' },
+          { label: 'Type de surface', options: ['Toiture en bac acier', 'Toiture en béton', 'Toiture en tuiles', 'Parking', 'Terrain'] },
+        ],
+        utility: [
+          { label: 'Distance au poste de raccordement le plus proche' },
+          { label: 'Statut du terrain', options: ['En propriété', 'En location', "En cours d'acquisition"] },
+          { label: 'Raccordement envisagé', options: ['Basse tension', 'Moyenne tension', 'Haute tension'] },
+        ],
+        electricite: [
+          { label: 'Niveau de tension', options: ['Basse tension', 'Moyenne tension', 'Moyenne et basse tension'] },
+          { label: 'Stade du projet', options: ["Appel d'offres", 'Chantier en cours', 'Site en exploitation'] },
+          { label: 'Date de remise ou de démarrage' },
+        ],
+        exploitation: [
+          { label: 'Année de mise en service' },
+          { label: 'Marque des onduleurs' },
+          { label: 'Supervision déjà en place', options: ['Oui', 'Non'] },
+        ],
+      } as Record<Unit, TechnicalField[]>,
+    },
+    person: {
+      legend: 'Vos coordonnées',
+      name: 'Nom',
+      company: 'Société',
+      email: 'E-mail',
+      phone: 'Téléphone',
+      channel: 'Vous préférez être contacté par',
+      channels: ['Téléphone', 'WhatsApp', 'E-mail'],
+      message: 'Précisions (facultatif)',
+    },
+    recap: { title: 'Votre demande', project: 'Projet', need: 'Besoin' },
+    errors: {
+      unit: 'Choisissez le domaine de votre projet.',
+      name: 'Indiquez votre nom.',
+      reach: 'Indiquez un e-mail ou un téléphone pour que nous puissions vous répondre.',
+      email: "Vérifiez l'adresse e-mail.",
+    },
+    sent: {
+      whatsapp: (email: string) => `WhatsApp s'ouvre avec la demande préparée, il vous reste à l'envoyer. Sinon, écrivez à ${email}.`,
+      email: (email: string) => `Votre messagerie s'ouvre avec la demande préparée, il vous reste à l'envoyer. Sinon, écrivez à ${email}.`,
+      demo: "Version de démonstration : votre demande est complète, mais rien n'est envoyé.",
+      noWhatsApp: "Le numéro WhatsApp n'est pas encore configuré. Utilisez l'envoi par e-mail.",
+    },
+    mailSubject: 'Demande de projet',
+  },
+
+  demoTag: 'Version de démonstration',
+  ctaBar: { title: 'Votre projet en quatre étapes.', text: 'Envoi par WhatsApp ou par e-mail.' },
+  whatsapp: { label: 'Écrire sur WhatsApp', message: 'Bonjour Eqnovia, je souhaite discuter de mon projet.' },
+
+  footer: {
+    text: 'Solaire, stockage et électricité industrielle.',
+    jobs: 'Métiers',
+    contact: 'Contact',
+    top: 'Haut de page',
+  },
+};
+
+export type View = 'accueil' | 'solutions' | 'utility' | 'electricite' | 'exploitation' | 'realisations';
+export type Unit = 'solutions' | 'utility' | 'electricite' | 'exploitation';
+export interface WhoEntry { title: string; text: string; to: Unit; section?: string }
+export interface TechnicalField { label: string; options?: string[] }
+export type Locale = typeof content;
+
+export const fr: Locale = frenchSpacing(content);
